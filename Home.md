@@ -14,5 +14,5 @@ _**La información de esta wiki es de referencia y ha sido generada como ejemplo
 
 _**Cordialmente**_
 
-_**Johan Steven Sierra Cortes **_
-_**Hernan David Rodriguez Blanco **_
+_Johan Steven Sierra Cortes_
+_Hernan David Rodriguez Blanco_
