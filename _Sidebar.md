@@ -1,7 +1,10 @@
-## Generalidades
-* [Descripción](Descripción)
-## Modelo Conceptual
-## Análisis
-* [Requerimientos](Requerimientos)
-## Análisis
-* [Requerimientos](Requerimientos)
+#### GENERALIDADES ####
+[Descripción](Descripción)
+***
+#### ANALISIS ####
+[Requerimientos](Requerimientos)
+[Historias Usuario](historias_usuario)
+***
+#### DISEÑO ####
+[Prototipo](Prototipo)
+***
