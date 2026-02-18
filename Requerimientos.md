@@ -3,7 +3,7 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Elsa Patero|Eldoc Thor|SI|08/26/2026|
+|Johan Steven Sierra Cortes|Hernan David Rodriguez Blanco|NO|00/00/0000|
 
 | Nro. | Descripción |
 |-|-|
