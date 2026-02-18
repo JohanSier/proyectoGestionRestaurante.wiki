@@ -1,2 +1,2 @@
-## Descripción
+## Savor
 Funcionalidades. redactar()
