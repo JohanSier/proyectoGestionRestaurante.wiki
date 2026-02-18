@@ -1,5 +1,6 @@
 ### Savor - Gestión de Restaurante
 ---
+**Plataforma web para la gestión integral de restaurantes. Optimiza la operación diaria centralizando mesas, productos y pedidos en tiempo real.**
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
