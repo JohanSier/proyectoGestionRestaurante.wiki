@@ -1,6 +1,6 @@
 ### Savor - Gestión de Restaurante
 ---
-**Este proyecto consiste en el desarrollo de una aplicación web de gestión integral para restaurantes, diseñada para organizar, centralizar y optimizar la operación diaria de manera sencilla, estructurada y eficiente.
+Este proyecto consiste en el desarrollo de una aplicación web de gestión integral para restaurantes, diseñada para organizar, centralizar y optimizar la operación diaria de manera sencilla, estructurada y eficiente.
 
 La plataforma permitirá administrar mesas, productos y pedidos en tiempo real, proporcionando control operativo claro sobre el estado del salón, el flujo de órdenes y el cierre de cuentas.**
 
