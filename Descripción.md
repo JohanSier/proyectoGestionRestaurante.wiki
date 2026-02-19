@@ -1,2 +1,7 @@
 ## Producto: Savor
-Funcionalidades. redactar()
+
+Este proyecto consiste en el desarrollo de una aplicación web llamada Savor, orientada a la gestión de restaurantes y al manejo eficiente del servicio en mesa, diseñada para que los restaurantes puedan organizar y administrar sus pedidos, mesas y menú de manera sencilla y estructurada. La aplicación permitirá registrar productos del menú con información detallada como nombre, categoría, precio, disponibilidad y descripción, así como gestionar las mesas del restaurante y el estado de cada una durante el servicio. Con ello, cada establecimiento podrá mantener un control claro de su operación diaria y mejorar la organización dentro del local.
+
+La aplicación permitirá crear y gestionar pedidos asociados a una mesa, agregar productos al pedido, consultar el detalle del consumo en tiempo real, actualizar la información cuando sea necesario (por ejemplo, si se agregan más platos o bebidas al pedido) y también cerrar la cuenta una vez finalizado el servicio. Además, se cuidará que la información del menú esté correctamente organizada para evitar confusiones o duplicación de productos dentro del sistema.
+
+También contará con funciones de visualización y organización del servicio, para que el personal del restaurante pueda identificar fácilmente el estado de las mesas y los pedidos activos. Se podrá consultar qué mesas están disponibles, cuáles están ocupadas y cuáles ya han finalizado su servicio, permitiendo así una mejor gestión del flujo de clientes y del trabajo dentro del restaurante.
