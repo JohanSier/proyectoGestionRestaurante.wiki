@@ -4,7 +4,7 @@
 #### ANALISIS ####
 + [Requerimientos](Requerimientos)
 
-+ [Historias de Usuario](Historias_de_Usuario)
++ [Historias de Usuario](Historias de Usuario)
 ***
 #### DISEÑO ####
 + [Prototipo](Prototipo)
