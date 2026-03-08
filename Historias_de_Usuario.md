@@ -1,6 +1,6 @@
 | Código | Nombre | PU | Prioridad | Responsable |
 |-------------------------|-------------------------------|----|-----------|-------------|
-| [HU001](HU001) | Registrar mesa | s | Alta | @Vinni |
+| [HU001](HU001) | Registrar mesa | s | Alta | N/A |
 | [HU002](HU002) | Visualizar estado de mesas | s | Alta | @Vinni |
 | [HU003](HU003) | Cambiar mesa a fuera de servicio | xs | Media | @Vinni |
 | [HU004](HU004) | Crear pedido asociado a una mesa | m | Alta | @Vinni |
