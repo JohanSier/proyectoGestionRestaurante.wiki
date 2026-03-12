@@ -10,7 +10,7 @@
 | [HU008](HU008) | Cerrar pedido y confirmar pago | M | Alta | Johan Sierra |
 | [HU009](HU009) | Gestionar catálogo de productos | M | Alta | Hernan Rodriguez |
 | [HU010](HU010) | Visualizar panel general del estado del restaurante | S | Media | Hernan Rodriguez |
-| [HU011](HU001) | Generar y consultar recibos de venta | S | Media | Hernan Rodriguez |
+| [HU011](HU011) | Generar y consultar recibos de venta | S | Media | Hernan Rodriguez |
 
 
 
