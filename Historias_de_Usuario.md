@@ -1,6 +1,6 @@
 | Código | Nombre | PU | Prioridad | Responsable |
 |-------------------------|-----------------------------------------|----|-----------|-------------|
-| [HU001](HU001) | Generar y consultar recibos de venta | S | Alta | Johan Sierra|
+| [HU001](HU001) | Inicio de Sesión en la Plataforma | S | Alta | Johan Sierra|
 | [HU002](HU002) | Registrar y administrar mesas | S | Alta | Johan Sierra |
 | [HU003](HU003) | Visualizar estado de las mesas en tiempo real | S | Alta | Hernan Rodriguez |
 | [HU004](HU004) | Cambiar estado de mesa (Libre, Ocupada, Fuera de servicio) | S | Media | Johan Sierra |
