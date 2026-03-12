@@ -10,5 +10,7 @@
 | [HU008](HU008) | Gestionar catálogo de productos | M | Alta | Hernan Rodriguez |
 | [HU009](HU009) | Visualizar panel general del estado del restaurante | S | Media | Hernan Rodriguez |
 | [HU010](HU010) | Generar y consultar recibos de venta | S | Media | Hernan Rodriguez |
+| [HU010](HU010) | Generar y consultar recibos de venta | S | Alta | Johan Sierra|
+
 
 PU= Talla de camisetas
