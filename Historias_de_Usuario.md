@@ -5,7 +5,7 @@
 | [HU003](HU003) | Acceder al panel principal de Savor | S | Media | Johan Sierra |
 | [HU004](HU004) | Crear pedido asociado a una mesa | XL | Alta | Hernán Rodríguez |
 | [HU005](HU005) | Gestionar productos dentro de un pedido | S | Alta | Johan Sierra |
-| [HU006](HU006) | Visualizar resumen y control del pedido | M | Alta | Hernán Rodríguez |
+| [HU006](HU006) | Visualizar catálogo de productos | S | Alta | Hernán Rodríguez |
 | [HU007](HU007) | Cerrar pedido y confirmar pago | S | Alta | Johan Sierra |
 | [HU008](HU008) | Gestionar catálogo de productos | M | Alta | Johan Sierra |
 | [HU009](HU009) | Visualizar panel general del estado del restaurante | M | Alta | Hernán Rodríguez |
