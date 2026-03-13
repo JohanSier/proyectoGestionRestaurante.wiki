@@ -11,6 +11,7 @@
 | [HU009](HU009) | Visualizar panel general del estado del restaurante | M | Alta | Hernán Rodríguez |
 | [HU010](HU010) | Generar y consultar recibos de venta | S | Media | Hernán Rodríguez |
 | [HU011](HU011) | Registrar y administrar mesas | S | Media | Hernán Rodríguez |
+| [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
 
 
 
