@@ -6,7 +6,7 @@
 | [HU004](HU004) | Crear pedido asociado a una mesa | XL | Alta | Hernán Rodríguez |
 | [HU005](HU005) | Gestionar productos dentro de un pedido | S | Alta | Johan Sierra |
 | [HU006](HU006) | Visualizar catálogo de productos | S | Alta | Hernán Rodríguez |
-| [HU007](HU007) | Cerrar pedido y confirmar pago | S | Alta | Johan Sierra |
+| [HU007](HU007) | Enviar pedido a cocina | M | Alta | Johan Sierra |
 | [HU008](HU008) | Gestionar catálogo de productos | M | Alta | Johan Sierra |
 | [HU009](HU009) | Visualizar panel general del estado del restaurante | M | Alta | Hernán Rodríguez |
 | [HU010](HU010) | Generar y consultar recibos de venta | S | Media | Hernán Rodríguez |
