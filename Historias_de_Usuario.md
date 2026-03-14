@@ -10,7 +10,7 @@
 | [HU008](HU008) | Registrar nuevos productos del menú  | L | Alta | Johan Sierra |
 | [HU009](HU009) | Calcular automáticamente el total del pedido | XS | Medio | Hernán Rodríguez |
 | [HU010](HU010) | Cerrar y registrar el pago de una mesa | XL | Alta | Hernán Rodríguez |
-| [HU011](HU011) |  | S | Media | Hernán Rodríguez |
+| [HU011](HU011) | Gestionar usuarios del personal del restaurante | XL | Alta | Hernán Rodríguez |
 | [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
 | [HU013](HU013) | Marcar pedido como listo en cocina | M | Alta | Johan Sierra |
 | [HU014](HU014) | Generar múltiples mesas del restaurante | M | Media | Johan Sierra |
