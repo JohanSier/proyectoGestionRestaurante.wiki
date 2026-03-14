@@ -8,7 +8,7 @@
 | [HU006](HU006) | Visualizar catálogo de productos | S | Alta | Hernán Rodríguez |
 | [HU007](HU007) | Enviar pedido a cocina | M | Alta | Johan Sierra |
 | [HU008](HU008) | Registrar nuevos productos del menú  | L | Alta | Johan Sierra |
-| [HU009](HU009) | Calcular automáticamente el total del pedido | M | Alta | Hernán Rodríguez |
+| [HU009](HU009) | Calcular automáticamente el total del pedido | XS | Medio | Hernán Rodríguez |
 | [HU010](HU010) |  | S | Media | Hernán Rodríguez |
 | [HU011](HU011) |  | S | Media | Hernán Rodríguez |
 | [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
