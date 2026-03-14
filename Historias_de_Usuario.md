@@ -13,7 +13,7 @@
 | [HU011](HU011) | Registrar y administrar mesas | S | Media | Hernán Rodríguez |
 | [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
 | [HU013](HU013) | Marcar pedido como listo en cocina | M | Alta | Johan Sierra |
-| [HU014](HU013) | Generar múltiples mesas del restaurante | M | Media | Johan Sierra |
+| [HU014](HU014) | Generar múltiples mesas del restaurante | M | Media | Johan Sierra |
 
 
 
