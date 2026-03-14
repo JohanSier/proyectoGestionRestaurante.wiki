@@ -12,7 +12,7 @@
 | [HU010](HU010) | Generar y consultar recibos de venta | S | Media | Hernán Rodríguez |
 | [HU011](HU011) | Registrar y administrar mesas | S | Media | Hernán Rodríguez |
 | [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
-| [HU013](HU014) | Marcar pedido como listo en cocina | M | Alta | Johan Sierra |
+| [HU013](HU013) | Marcar pedido como listo en cocina | M | Alta | Johan Sierra |
 | [HU014](HU013) | Generar múltiples mesas del restaurante | M | Media | Johan Sierra |
 
 
