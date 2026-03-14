@@ -14,6 +14,7 @@
 | [HU012](HU012) | Visualizar pedidos enviados a cocina | L | Alta | Johan Sierra |
 | [HU013](HU013) | Marcar pedido como listo en cocina | M | Alta | Johan Sierra |
 | [HU014](HU014) | Generar múltiples mesas del restaurante | M | Media | Johan Sierra |
+| [HU015](HU015) | Generar una alerta interna del restaurante | L | Media | Hernán Rodríguez |
 
 
 
