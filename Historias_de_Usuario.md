@@ -16,6 +16,9 @@
 | [HU014](HU014) | Generar múltiples mesas del restaurante | M | Alta | Johan Sierra |
 | [HU015](HU015) | Generar una alerta interna del restaurante | L | Media | Hernán Rodríguez |
 | [HU016](HU016) | Actualizar disponibilidad de platos desde cocina | L | Alta | Hernán Rodríguez |
+| [HU017](HU017) | Visualizar historial de recibos | L | Medio | Johan Sierra |
+| [HU018](HU018) | Descargar recibos del sistema | S | Baja | Hernán Rodríguez |
+| [HU019](HU019) |  | L | Alta | Johan Sierra|
 
 
 
