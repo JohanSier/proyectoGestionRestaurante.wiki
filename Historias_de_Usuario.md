@@ -18,8 +18,6 @@
 | [HU016](HU016) | Actualizar disponibilidad de platos desde cocina | L | Alta | Hernán Rodríguez |
 | [HU017](HU017) | Visualizar historial de recibos | L | Medio | Johan Sierra |
 | [HU018](HU018) | Descargar recibos del sistema | S | Baja | Hernán Rodríguez |
-| [HU019](HU019) |  | L | Alta | Johan Sierra|
-
 
 
 PU= Talla de camisetas
