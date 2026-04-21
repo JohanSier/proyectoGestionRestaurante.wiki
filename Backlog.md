@@ -12,3 +12,6 @@
 |--------|------------------------------------------------|-----|-------------|
 | [HU001](HU001) | Autenticación de usuarios en el sistema| S | Hernán Rodríguez|
 | [HU004](HU004) | Crear pedido asociado a una mesa | L | Hernán Rodríguez|
+
+## HU Pivote
+
