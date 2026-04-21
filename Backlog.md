@@ -1,9 +1,5 @@
 ### Product Backlog 
 
-# Product Backlog
-
-# Product Backlog
-
 | ID     | Historia de Usuario | PHU | Responsable |
 |--------|------------------------------------------------|-----|-------------|
 | [HU001](HU001) | Autenticación de usuarios en el sistema| S | Hernán Rodríguez|
